@@ -1,0 +1,8 @@
+node_modules
+dist
+out
+release
+dev-logs
+*.log
+.DS_Store
+electron-dist
